@@ -1,0 +1,103 @@
+/* FUNDO DA TELA */
+.auth-wrapper {
+  min-height: 100vh;
+  background: linear-gradient(135deg, #fdf6ec, #f4eef8);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 40px 16px;
+}
+
+/* CARD PRINCIPAL */
+.auth-card {
+  width: 100%;
+  max-width: 520px;
+  background: #ffffff;
+  border-radius: 28px;
+  padding: 48px 40px;
+  box-shadow: 0 25px 60px rgba(0, 0, 0, 0.12);
+  border: 2px solid #ece3f6;
+  animation: fadeUp 0.6s ease;
+}
+
+/* TITULO */
+.auth-title {
+  font-size: 2.4rem;
+  font-weight: 700;
+  color: #3a2a4d;
+  margin-bottom: 32px;
+  text-align: center;
+}
+
+/* LABEL */
+.auth-label {
+  font-weight: 600;
+  margin-bottom: 6px;
+  color: #5c1d73;
+}
+
+/* INPUT */
+.auth-input {
+  width: 100%;
+  border-radius: 12px;
+  border: 1px solid #d6c8e6;
+  padding: 12px 16px;
+  margin-bottom: 18px;
+  outline: none;
+  transition: 0.3s;
+}
+
+.auth-input:focus {
+  border-color: #7a2c8b;
+  box-shadow: 0 0 0 3px rgba(122, 44, 139, 0.15);
+}
+
+/* CHECKBOX */
+.auth-check {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 24px;
+}
+
+/* BOTÃO */
+.auth-btn {
+  width: 100%;
+  border-radius: 999px;
+  padding: 14px;
+  background: #5c1d73;
+  color: #fff;
+  font-weight: 600;
+  border: none;
+  transition: 0.3s;
+}
+
+.auth-btn:hover {
+  background: #4a1366;
+  transform: translateY(-2px);
+}
+
+/* LINKS */
+.auth-link {
+  display: block;
+  text-align: center;
+  margin-top: 20px;
+  color: #7a2c8b;
+  font-weight: 500;
+  text-decoration: none;
+}
+
+.auth-link:hover {
+  text-decoration: underline;
+}
+
+@keyframes fadeUp {
+  from {
+    opacity: 0;
+    transform: translateY(25px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
